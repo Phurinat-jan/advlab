@@ -1,0 +1,10 @@
+downloads/
+*.mp4
+*.webm
+*.mkv
+*.part
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
